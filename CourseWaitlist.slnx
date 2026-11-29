@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CourseWaitlist.Api/CourseWaitlist.Api.csproj" />
+    <Project Path="src/CourseWaitlist/CourseWaitlist.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CourseWaitlist.Tests/CourseWaitlist.Tests.csproj" />
+  </Folder>
+</Solution>
