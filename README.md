@@ -515,5 +515,6 @@ curl.exe -k -X POST https://localhost:52912/api/courses/CS201/drop `
   -H "Content-Type: application/json" `
   -d '{"learnerId":"L1"}'
 
-
-  Github Copilot Logs
+## Github Copilot Logs
+  ChatLog1.md
+  ChatLog2.md
